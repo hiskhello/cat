@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark Manager - Sk</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #555;
+            margin-top: 30px;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        a {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            background-color: #007bff;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: 0.3s ease;
+            font-weight: bold;
+        }
+
+        a:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+
+        /* Different colors for sections */
+        h2:nth-of-type(2) + p a,
+        h2:nth-of-type(2) ~ p a {
+            background-color: #28a745;
+        }
+
+        h2:nth-of-type(2) ~ p a:hover {
+            background-color: #1e7e34;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My Bookmarks - Sk</h1>
+
+    <h2>Primary Bookmarks</h2>
+    <p><a target="_blank" href="https://www.google.com">Open Google</a></p>
+    <p><a target="_blank" href="https://www.Youtube.com">Open Youtube</a></p>
+    <p><a target="_blank" href="https://www.github.com">Open Github</a></p>
+
+    <h2>Secondary Bookmarks</h2>
+    <p><a target="_blank" href="https://www.instagram.com">Open Instagram</a></p>
+    <p><a target="_blank" href="https://www.stackoverflow.com">Open Stackoverflow</a></p>
+</body>
+</html>
